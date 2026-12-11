@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T10:01:23Z",
+  "generated_at": "2026-12-11T17:28:23Z",
   "installer": {
     "latest_version": "0.1.0",
     "downloads": [
@@ -11,8 +11,8 @@
   },
   "codex": {
     "recommended": {
-      "app_version": "26.1201.41126",
-      "msix_version": "26.1201.5006.0",
+      "app_version": "26.1209.21633",
+      "msix_version": "26.1209.2433.0",
       "min_app_version_for_deepseek": "26.700.0",
       "max_tested_version": "26.924.2738.0",
       "max_untested_delta": "major",
@@ -25,13 +25,13 @@
       "needs_admin_account": true,
       "assets": {
         "x64": {
-          "filename": "OpenAI.Codex_26.1201.5006.0_x64__2p2nqsd0c76g0.Msix",
-          "sha256": "e0c287fb14ba150802b63814d632e6cd5288b362dddbd5b85c9d4317ebe22bff",
-          "size": 727816422,
+          "filename": "OpenAI.Codex_26.1209.2433.0_x64__2p2nqsd0c76g0.Msix",
+          "sha256": "536a273b11764d27e3cc1bdfa961405e8649d3fada3b0b8d1f2a59cf330da899",
+          "size": 773610133,
           "sources": [
             { "kind": "store_fe3", "priority": 0, "label": "微软官方服务器" },
             { "kind": "url", "priority": 2, "url": "https://codexapp.agentsmirror.com/latest/win-x64", "connect_timeout_seconds": 10, "threads": 2, "label": "备用下载服务器" },
-            { "kind": "github_release", "priority": 9, "repo": "Wangnov/codex-app-mirror", "tag": "codex-app-26.1201.41126", "proxies": [ "https://gh-proxy.org/", "" ], "label": "GitHub 镜像" }
+            { "kind": "github_release", "priority": 9, "repo": "Wangnov/codex-app-mirror", "tag": "codex-app-26.1209.21633", "proxies": [ "https://gh-proxy.org/", "" ], "label": "GitHub 镜像" }
           ]
         },
         "arm64": null
@@ -66,5 +66,5 @@
   "promo": { "link": "Codex 装好了，然后呢？完整教程：上手、进阶、避坑", "panel_link": "Codex 最新完整教程：上手、进阶、避坑", "title": "Codex 教程", "text": "扫码关注公众号 Joeyspace\n回复「Codex」获取教程", "qr_png_url": "" },
   "telemetry": { "enabled": false, "endpoint": "" },
   "rollout_percent": 100,
-  "signature": "MoQIGX/Km5L2ide77ZSQsbI+JJCd189WhZTjAshzuYTJOmy2m/SknaW8Tevkdl+6Av/l7ugF7zAmJhIgwUNOCw=="
+  "signature": "IwCGqwZlpA6Ewhq7s1w7HVXMCm10VCvLT7JLkoWlQf8TQAo+/Vkw97lBVCDhR0k2izm+NPYM3cOEazt4cIUeDw=="
 }
